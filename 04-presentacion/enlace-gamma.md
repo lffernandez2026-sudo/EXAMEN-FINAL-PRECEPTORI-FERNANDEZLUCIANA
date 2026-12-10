@@ -1,7 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
-
+https://app.presentations.ai/view/wkXZKTXYTDPZcvEk
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
 2. Contexto del caso y pregunta del módulo
